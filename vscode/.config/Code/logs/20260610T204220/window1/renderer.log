@@ -1,0 +1,7 @@
+2026-06-10 20:42:21.366 [info] Started local extension host with pid 42068.
+2026-06-10 20:42:21.383 [info] Started initializing default profile extensions in extensions installation folder. file:///home/amathew/.vscode/extensions
+2026-06-10 20:42:21.479 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/amathew/.vscode/extensions
+2026-06-10 20:42:21.788 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-10 20:42:21.980 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-06-10 20:42:24.229 [info] [perf] Render performance baseline is 15ms
+2026-06-10 20:42:26.789 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false

@@ -1,0 +1,12 @@
+2026-06-10 20:42:20.488 [info] StorageMainService: creating application shared storage
+2026-06-10 20:42:20.525 [info] [shared storage] Creating shared storage database at '/home/amathew/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: true)
+2026-06-10 20:42:20.525 [info] [shared storage] Initializing fallback application storage (path: /home/amathew/.config/Code/User/globalStorage/state.vscdb)
+2026-06-10 20:42:20.536 [info] [shared storage] Fallback application storage initialized with 3 items
+2026-06-10 20:42:20.536 [info] update#setState idle
+2026-06-10 20:42:50.537 [info] update#setState checking for updates
+2026-06-10 20:42:50.582 [info] update#setState idle
+2026-06-10 21:42:50.574 [info] update#setState checking for updates
+2026-06-10 21:42:50.778 [info] update#setState idle
+2026-06-10 22:42:50.579 [info] update#setState checking for updates
+2026-06-10 22:42:50.728 [info] update#setState idle
+2026-06-10 23:11:10.795 [info] Extension host with pid 42068 exited with code: 0, signal: unknown.

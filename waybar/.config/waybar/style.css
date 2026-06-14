@@ -1,0 +1,83 @@
+/* Reset default styles */
+* {
+    font-family: "JetBrainsMono Nerd Font", "Roboto", sans-serif;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+}
+
+/* Make the main bar completely transparent */
+window#waybar {
+    background-color: transparent;
+    color: #ffffff;
+}
+
+/* Define global styling for all modules to look like dark pills */
+#workspaces,
+#window,
+#clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#tray,
+#mode,
+#idle_inhibitor,
+#scratchpad,
+#power-profiles-daemon,
+#mpd,
+#mpris,
+#custom-power,
+#bluetooth {
+    background-color: rgba(30, 30, 46, 0.75); /* Dark background with subtle transparency */
+    color: #ffffff;                             /* White text */
+    border-radius: 15px;                        /* Gives the capsule/pill look */
+    padding: 2px 15px;                          /* Internal spacing */
+    margin: 5px 4px;                            /* Space between separate pills */
+}
+
+/* Specific workspace styling for Hyprland */
+#workspaces button {
+    padding: 0 5px;
+    color: rgba(255, 255, 255, 0.4);            /* Dim inactive workspaces */
+    background-color: transparent;
+}
+
+#workspaces button.active {
+    color: #ffffff;                             /* Bright white for active workspace */
+    font-weight: bold;
+}
+
+#workspaces button.urgent {
+    color: #f38ba8;                             /* Red warning for urgent notifications */
+}
+
+/* Hover effect on buttons for better interactivity */
+#workspaces button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+/* Clean up the system tray */
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+
+#custom-notification {
+    font-family: "Noto Sans Symbols", "Font Awesome 6 Free";
+    font-size: 16px;
+    color: #ffffff;
+    /* Increases horizontal spacing: 0px top/bottom, 20px left/right */
+    padding: 0 20px;
+}

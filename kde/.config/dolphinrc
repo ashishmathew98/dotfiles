@@ -1,0 +1,29 @@
+[CompactMode]
+UseSystemFont=false
+ViewFont=JetBrainsMono Nerd Font Propo,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
+
+[DetailsMode]
+UseSystemFont=false
+ViewFont=JetBrainsMono Nerd Font Propo,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
+
+[General]
+RememberOpenedTabs=false
+Version=202
+ViewPropsTimestamp=2026,6,10,18,31,52.152
+
+[IconsMode]
+UseSystemFont=false
+ViewFont=JetBrainsMono Nerd Font Propo,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=cursorthumbnail,exrthumbnail,opendocumentthumbnail,windowsimagethumbnail,windowsexethumbnail,appimagethumbnail,comicbookthumbnail,kraorathumbnail,djvuthumbnail,directorythumbnail,ebookthumbnail,audiothumbnail,imagethumbnail,jpegthumbnail,svgthumbnail,glycin-heif,glycin-jxl,glycin-svg,glycin-image-rs
+
+[UiSettings]
+ColorScheme=BreezeDark
